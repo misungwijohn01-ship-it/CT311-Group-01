@@ -2,7 +2,7 @@ CT 311 – Smartphone Processor Assignment
 
 
 
-Group Number: 08
+Group Number: 01
 
 
 
